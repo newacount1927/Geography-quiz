@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Geography Unit Quiz</title>
+  <style>
+    body { font-family: Arial, sans-serif; margin: 20px; background: #f4f8fc; }
+    h1 { text-align: center; }
+    .quiz-container { max-width: 800px; margin: auto; background: white; padding: 20px; border-radius: 10px; box-shadow: 0 0 10px rgba(0,0,0,0.1); }
+    .question { margin-bottom: 20px; }
+    button { padding: 10px 20px; margin-top: 20px; cursor: pointer; border: none; background: #0077cc; color: white; border-radius: 5px; }
+    button:hover { background: #005fa3; }
+    #result { margin-top: 20px; font-weight: bold; text-align: center; }
+  </style>
+</head>
+<body>
+  <div class="quiz-container">
+    <h1>Geography Unit Quiz</h1>
+    <form id="quizForm">
+
+      <!-- Questions -->
+      <div class="question">
+        <p>1. Which of the following is the oldest mountain range in North America?</p>
+        <input type="radio" name="q1" value="Rocky"> Rocky Mountains<br>
+        <input type="radio" name="q1" value="Sierra"> Sierra Nevada<br>
+        <input type="radio" name="q1" value="Appalachian"> Appalachian Mountains<br>
+      </div>
+
+      <div class="question">
+        <p>2. Which river forms part of the border between the United States and Mexico?</p>
+        <input type="radio" name="q2" value="Mississippi"> Mississippi River<br>
+        <input type="radio" name="q2" value="RioGrande"> Rio Grande<br>
+        <input type="radio" name="q2" value="Ohio"> Ohio River<br>
+      </div>
+
+      <div class="question">
+        <p>3. Lines that run east to west but measure north and south are called:</p>
+        <input type="radio" name="q3" value="Longitude"> Longitude<br>
+        <input type="radio" name="q3" value="Latitude"> Latitude<br>
+        <input type="radio" name="q3" value="Equator"> Equator<br>
+      </div>
+
+      <div class="question">
+        <p>4. Which region is broad, flat lowlands and has many rivers that flow into the Atlantic Ocean?</p>
+        <input type="radio" name="q4" value="GreatPlains"> Great Plains<br>
+        <input type="radio" name="q4" value="CoastalPlains"> Coastal Plains<br>
+        <input type="radio" name="q4" value="Rockies"> Rocky Mountains<br>
+      </div>
+
+      <div class="question">
+        <p>5. What body of water served as an early exploration route between North America and Asia?</p>
+        <input type="radio" name="q5" value="Atlantic"> Atlantic Ocean<br>
+        <input type="radio" name="q5" value="Pacific"> Pacific Ocean<br>
+        <input type="radio" name="q5" value="Gulf"> Gulf of Mexico<br>
+      </div>
+
+      <div class="question">
+        <p>6. What is the difference between latitude and longitude?</p>
+        <input type="radio" name="q6" value="LatLon"> Latitude measures N/S, Longitude measures E/W<br>
+        <input type="radio" name="q6" value="Wrong1"> Latitude measures E/W, Longitude measures N/S<br>
+        <input type="radio" name="q6" value="Wrong2"> Both measure N/S<br>
+      </div>
+
+      <div class="question">
+        <p>7. What river is known as the gateway to the west?</p>
+        <input type="radio" name="q7" value="Ohio"> Ohio River<br>
+        <input type="radio" name="q7" value="Missouri"> Missouri River<br>
+        <input type="radio" name="q7" value="Columbia"> Columbia River<br>
+      </div>
+
+      <div class="question">
+        <p>8. Which mountains are located west of the Rocky Mountains and east of the Sierra Nevada?</p>
+        <input type="radio" name="q8" value="Appalachians"> Appalachian Mountains<br>
+        <input type="radio" name="q8" value="GreatPlains"> Great Plains<br>
+        <input type="radio" name="q8" value="GreatBasin"> The Great Basin<br>
+      </div>
+
+      <div class="question">
+        <p>9. Which Great Lakes region provided inland ports for trade?</p>
+        <input type="radio" name="q9" value="GreatLakes"> Great Lakes<br>
+        <input type="radio" name="q9" value="RioGrande"> Rio Grande<br>
+        <input type="radio" name="q9" value="Pacific"> Pacific Ocean<br>
+      </div>
+
+      <div class="question">
+        <p>10. Which waterway connects the Great Lakes to the Atlantic Ocean?</p>
+        <input type="radio" name="q10" value="Mississippi"> Mississippi River<br>
+        <input type="radio" name="q10" value="StLawrence"> St. Lawrence River<br>
+        <input type="radio" name="q10" value="Colorado"> Colorado River<br>
+      </div>
+
+      <div class="question">
+        <p>11. Which river was explored by Lewis and Clark?</p>
+        <input type="radio" name="q11" value="Ohio"> Ohio River<br>
+        <input type="radio" name="q11" value="Columbia"> Columbia River<br>
+        <input type="radio" name="q11" value="Missouri"> Missouri River<br>
+      </div>
+
+      <div class="question">
+        <p>12. The equator is located at how many degrees latitude?</p>
+        <input type="radio" name="q12" value="90"> 90°<br>
+        <input type="radio" name="q12" value="0"> 0°<br>
+        <input type="radio" name="q12" value="180"> 180°<br>
+      </div>
+
+      <div class="question">
+        <p>13. The Prime Meridian is located at how many degrees longitude?</p>
+        <input type="radio" name="q13" value="0"> 0°<br>
+        <input type="radio" name="q13" value="90"> 90°<br>
+        <input type="radio" name="q13" value="180"> 180°<br>
+      </div>
+
+      <div class="question">
+        <p>14. Which gulf provided the French and Spanish with exploration routes to Mexico and other parts of America?</p>
+        <input type="radio" name="q14" value="GulfMexico"> Gulf of Mexico<br>
+        <input type="radio" name="q14" value="California"> Gulf of California<br>
+        <input type="radio" name="q14" value="Persian"> Persian Gulf<br>
+      </div>
+
+      <div class="question">
+        <p>15. Which ocean was an early exploration destination as a route to Asia?</p>
+        <input type="radio" name="q15" value="Atlantic"> Atlantic Ocean<br>
+        <input type="radio" name="q15" value="Pacific"> Pacific Ocean<br>
+        <input type="radio" name="q15" value="Indian"> Indian Ocean<br>
+      </div>
+
+      <div class="question">
+        <p>16. The Appalachian Mountains are located near which coastal region?</p>
+        <input type="radio" name="q16" value="Gulf"> Gulf Coastal Plain<br>
+        <input type="radio" name="q16" value="Atlantic"> Atlantic Coastal Plain<br>
+        <input type="radio" name="q16" value="Pacific"> Pacific Coast<br>
+      </div>
+
+      <div class="question">
+        <p>17. Which plains region is known for fertile soil and farming of wheat and corn?</p>
+        <input type="radio" name="q17" value="GreatPlains"> Great Plains<br>
+        <input type="radio" name="q17" value="CoastalPlains"> Coastal Plains<br>
+        <input type="radio" name="q17" value="Piedmont"> Piedmont<br>
+      </div>
+
+      <div class="question">
+        <p>18. Which mountain range contains the Continental Divide?</p>
+        <input type="radio" name="q18" value="Rockies"> Rocky Mountains<br>
+        <input type="radio" name="q18" value="Appalachians"> Appalachian Mountains<br>
+        <input type="radio" name="q18" value="Sierra"> Sierra Nevada<br>
+      </div>
+
+      <div class="question">
+        <p>19. Which region has rolling hills and is located between the Appalachian Mountains and the Coastal Plain?</p>
+        <input type="radio" name="q19" value="Piedmont"> Piedmont<br>
+        <input type="radio" name="q19" value="GreatPlains"> Great Plains<br>
+        <input type="radio" name="q19" value="InteriorLowlands"> Interior Lowlands<br>
+      </div>
+
+      <div class="question">
+        <p>20. Which river system is the longest in the United States?</p>
+        <input type="radio" name="q20" value="MississippiMissouri"> Mississippi-Missouri<br>
+        <input type="radio" name="q20" value="Ohio"> Ohio River<br>
+        <input type="radio" name="q20" value="RioGrande"> Rio Grande<br>
+      </div>
+
+      <div class="question">
+        <p>21. Which hemisphere is the United States located in?</p>
+        <input type="radio" name="q21" value="NorthWest"> Northern & Western Hemisphere<br>
+        <input type="radio" name="q21" value="SouthEast"> Southern & Eastern Hemisphere<br>
+        <input type="radio" name="q21" value="NorthEast"> Northern & Eastern Hemisphere<br>
+      </div>
+
+      <div class="question">
+        <p>22. The South Pole is located at what latitude?</p>
+        <input type="radio" name="q22" value="90S"> 90°S<br>
+        <input type="radio" name="q22" value="0"> 0°<br>
+        <input type="radio" name="q22" value="90N"> 90°N<br>
+      </div>
+
+      <div class="question">
+        <p>23. The North Pole is located at what latitude?</p>
+        <input type="radio" name="q23" value="90N"> 90°N<br>
+        <input type="radio" name="q23" value="0"> 0°<br>
+        <input type="radio" name="q23" value="90S"> 90°S<br>
+      </div>
+
+      <div class="question">
+        <p>24. Which river was important for transporting farm and industrial products?</p>
+        <input type="radio" name="q24" value="MississippiMissouri"> Mississippi & Missouri Rivers<br>
+        <input type="radio" name="q24" value="Colorado"> Colorado River<br>
+        <input type="radio" name="q24" value="Columbia"> Columbia River<br>
+      </div>
+
+      <div class="question">
+        <p>25. Which waterway was explored by the Spanish?</p>
+        <input type="radio" name="q25" value="Colorado"> Colorado River<br>
+        <input type="radio" name="q25" value="RioGrande"> Rio Grande<br>
+        <input type="radio" name="q25" value="StLawrence"> St. Lawrence River<br>
+      </div>
+
+      <!-- Submit -->
+      <button type="button" onclick="checkAnswers()">Submit Quiz</button>
+    </form>
+
+    <div id="result"></div>
+  </div>
+
+  <script>
+    function checkAnswers() {
+      const answers = {
+        q1: "Appalachian",
+        q2: "RioGrande",
+        q3: "Latitude",
+        q4: "CoastalPlains",
+        q5: "Pacific",
+        q6: "LatLon",
+        q7: "Ohio",
+        q8: "GreatBasin",
+        q9: "GreatLakes",
+        q10: "StLawrence",
+        q11: "Columbia",
+        q12: "0",
+        q13: "0",
+        q14: "GulfMexico",
+        q15: "Pacific",
+        q16: "Atlantic",
+        q17: "GreatPlains",
+        q18: "Rockies",
+        q19: "Piedmont",
+        q20: "MississippiMissouri",
+        q21: "NorthWest",
+        q22: "90S",
+        q23: "90N",
+        q24: "MississippiMissouri",
+        q25: "Colorado"
+      };
+
+      let score = 0;
+      let total = Object.keys(answers).length;
+
+      for (let q in answers) {
+        let selected = document.querySelector(`input[name="${q}"]:checked`);
+        if (selected && selected.value === answers[q]) {
+          score++;
+        }
+      }
+
+      document.getElementById("result").innerText = `You got ${score} out of ${total} correct.`;
+    }
+  </script>
+</body>
+</html>
